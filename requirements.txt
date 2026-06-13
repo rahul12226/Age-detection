@@ -1,0 +1,16 @@
+# Long-Hair Gender Identification — dependencies
+# Tested on Python 3.12 (Windows).  Create the env with:
+#     py -V:3.12 -m venv venv
+#     venv\Scripts\python -m pip install -r requirements.txt
+#
+# Tkinter (the GUI) ships with the standard CPython installer — no pip needed.
+
+numpy
+opencv-python          # image I/O + drawing
+pillow                 # display images in Tkinter
+mediapipe              # hair segmentation (selfie-multiclass model)
+insightface            # pretrained face detection + age + gender (buffalo_l, ONNX)
+onnxruntime            # runs the InsightFace ONNX models (CPU; no TensorFlow needed)
+
+# Optional — only needed to run evaluate.py against the UTKFace benchmark:
+datasets               # streams labelled UTKFace faces from Hugging Face

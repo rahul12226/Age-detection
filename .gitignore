@@ -1,0 +1,22 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Model weights — auto-downloaded on first run (too large for GitHub, >100 MB each)
+models/
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Evaluation / temp outputs
+eval_*.txt
+_tmp_*.py
+
+# IDE / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
